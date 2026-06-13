@@ -1,0 +1,235 @@
+2026-06-12 19:14:25,030 [INFO] __main__: Bot starting...
+2026-06-12 19:14:25,033 [INFO] aiogram.dispatcher: Start polling
+2026-06-12 19:14:28,063 [INFO] aiogram.dispatcher: Run polling for bot @multitoooll_bot id=8735469870 - 'MultiTool'
+2026-06-12 19:15:29,481 [INFO] aiogram.event: Update id=77839570 is handled. Duration 145 ms by bot id=8735469870
+2026-06-12 19:15:33,426 [INFO] aiogram.event: Update id=77839571 is handled. Duration 176 ms by bot id=8735469870
+2026-06-12 19:15:37,805 [INFO] aiogram.event: Update id=77839572 is handled. Duration 88 ms by bot id=8735469870
+2026-06-12 19:15:40,992 [INFO] aiogram.event: Update id=77839573 is handled. Duration 92 ms by bot id=8735469870
+2026-06-12 19:15:41,755 [INFO] aiogram.event: Update id=77839574 is handled. Duration 78 ms by bot id=8735469870
+2026-06-12 19:15:44,611 [INFO] aiogram.event: Update id=77839575 is handled. Duration 132 ms by bot id=8735469870
+2026-06-12 19:15:46,378 [INFO] aiogram.event: Update id=77839576 is handled. Duration 97 ms by bot id=8735469870
+2026-06-12 19:15:50,143 [INFO] aiogram.event: Update id=77839577 is handled. Duration 275 ms by bot id=8735469870
+2026-06-12 19:15:51,615 [INFO] aiogram.event: Update id=77839578 is handled. Duration 115 ms by bot id=8735469870
+2026-06-12 19:15:53,364 [INFO] aiogram.event: Update id=77839579 is handled. Duration 300 ms by bot id=8735469870
+2026-06-12 19:15:55,596 [INFO] aiogram.event: Update id=77839580 is handled. Duration 309 ms by bot id=8735469870
+2026-06-12 19:16:00,442 [INFO] aiogram.event: Update id=77839581 is handled. Duration 78 ms by bot id=8735469870
+2026-06-12 19:16:01,946 [INFO] aiogram.event: Update id=77839582 is handled. Duration 85 ms by bot id=8735469870
+2026-06-12 19:16:03,903 [INFO] aiogram.event: Update id=77839583 is handled. Duration 52 ms by bot id=8735469870
+2026-06-12 19:16:06,530 [INFO] aiogram.event: Update id=77839584 is handled. Duration 83 ms by bot id=8735469870
+2026-06-12 19:16:07,774 [INFO] aiogram.event: Update id=77839585 is handled. Duration 82 ms by bot id=8735469870
+2026-06-12 19:16:10,747 [INFO] aiogram.event: Update id=77839586 is handled. Duration 49 ms by bot id=8735469870
+2026-06-12 19:21:23,719 [WARNING] aiogram.dispatcher: Received SIGTERM signal
+2026-06-12 19:21:23,720 [INFO] aiogram.dispatcher: Polling stopped for bot @multitoooll_bot id=8735469870 - 'MultiTool'
+2026-06-12 19:21:23,720 [INFO] aiogram.dispatcher: Polling stopped
+2026-06-12 19:21:39,709 [INFO] __main__: Bot starting...
+2026-06-12 19:21:39,710 [INFO] aiogram.dispatcher: Start polling
+2026-06-12 19:21:39,851 [INFO] aiogram.dispatcher: Run polling for bot @multitoooll_bot id=8735469870 - 'MultiTool'
+2026-06-12 19:26:38,983 [WARNING] aiogram.dispatcher: Received SIGTERM signal
+2026-06-12 19:26:38,984 [INFO] aiogram.dispatcher: Polling stopped for bot @multitoooll_bot id=8735469870 - 'MultiTool'
+2026-06-12 19:26:38,984 [INFO] aiogram.dispatcher: Polling stopped
+2026-06-12 19:26:44,413 [INFO] __main__: Bot starting...
+2026-06-12 19:26:44,413 [INFO] aiogram.dispatcher: Start polling
+2026-06-12 19:26:44,560 [INFO] aiogram.dispatcher: Run polling for bot @multitoooll_bot id=8735469870 - 'MultiTool'
+2026-06-12 19:27:13,224 [INFO] aiogram.event: Update id=77839587 is handled. Duration 138 ms by bot id=8735469870
+2026-06-12 19:27:14,587 [INFO] aiogram.event: Update id=77839588 is handled. Duration 111 ms by bot id=8735469870
+2026-06-12 19:27:15,698 [INFO] aiogram.event: Update id=77839589 is handled. Duration 80 ms by bot id=8735469870
+2026-06-12 19:27:17,922 [INFO] aiogram.event: Update id=77839590 is handled. Duration 146 ms by bot id=8735469870
+2026-06-12 19:27:19,004 [INFO] aiogram.event: Update id=77839591 is handled. Duration 113 ms by bot id=8735469870
+2026-06-12 19:27:20,001 [INFO] aiogram.event: Update id=77839592 is handled. Duration 283 ms by bot id=8735469870
+2026-06-12 19:27:21,026 [INFO] aiogram.event: Update id=77839593 is handled. Duration 358 ms by bot id=8735469870
+2026-06-12 19:27:54,264 [INFO] aiogram.event: Update id=77839594 is handled. Duration 354 ms by bot id=8735469870
+2026-06-12 19:27:57,735 [INFO] aiogram.event: Update id=77839595 is handled. Duration 206 ms by bot id=8735469870
+2026-06-12 19:27:59,236 [INFO] aiogram.event: Update id=77839596 is handled. Duration 87 ms by bot id=8735469870
+2026-06-12 19:28:00,272 [INFO] aiogram.event: Update id=77839597 is handled. Duration 137 ms by bot id=8735469870
+2026-06-12 19:28:12,793 [INFO] aiogram.event: Update id=77839598 is handled. Duration 1700 ms by bot id=8735469870
+2026-06-12 19:28:28,816 [INFO] aiogram.event: Update id=77839599 is handled. Duration 154 ms by bot id=8735469870
+2026-06-12 19:28:30,619 [INFO] aiogram.event: Update id=77839600 is handled. Duration 107 ms by bot id=8735469870
+2026-06-12 19:28:32,042 [INFO] aiogram.event: Update id=77839601 is handled. Duration 159 ms by bot id=8735469870
+2026-06-12 19:28:33,971 [INFO] aiogram.event: Update id=77839602 is handled. Duration 86 ms by bot id=8735469870
+2026-06-12 19:28:35,070 [INFO] aiogram.event: Update id=77839603 is handled. Duration 100 ms by bot id=8735469870
+[download]   0.1% of    1.35MiB at  Unknown B/s ETA Unknown[download]   0.2% of    1.35MiB at    2.64MiB/s ETA 00:00  [download]   0.5% of    1.35MiB at    3.99MiB/s ETA 00:00[download]   1.1% of    1.35MiB at    7.03MiB/s ETA 00:00[download]   2.2% of    1.35MiB at    9.40MiB/s ETA 00:00[download]   4.6% of    1.35MiB at    2.66MiB/s ETA 00:00[download]   9.2% of    1.35MiB at    3.15MiB/s ETA 00:00[download]  18.4% of    1.35MiB at    4.47MiB/s ETA 00:00[download]  37.0% of    1.35MiB at    6.40MiB/s ETA 00:00[download]  74.0% of    1.35MiB at    8.59MiB/s ETA 00:00[download] 100.0% of    1.35MiB at   11.45MiB/s ETA 00:00[download] 100% of    1.35MiB in 00:00:00 at 2.13MiB/s                                                         2026-06-12 19:29:05,987 [INFO] aiogram.event: Update id=77839604 is handled. Duration 10467 ms by bot id=8735469870
+2026-06-12 19:29:15,656 [INFO] aiogram.event: Update id=77839605 is handled. Duration 90 ms by bot id=8735469870
+2026-06-12 19:29:17,410 [INFO] aiogram.event: Update id=77839606 is handled. Duration 82 ms by bot id=8735469870
+2026-06-12 19:29:20,862 [INFO] aiogram.event: Update id=77839607 is handled. Duration 86 ms by bot id=8735469870
+2026-06-12 19:29:22,928 [INFO] aiogram.event: Update id=77839608 is handled. Duration 102 ms by bot id=8735469870
+2026-06-12 19:29:38,575 [INFO] httpx: HTTP Request: GET https://huggingface.co/api/agent-harnesses "HTTP/1.1 200 OK"
+2026-06-12 19:29:38,700 [INFO] httpx: HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-small/revision/main "HTTP/1.1 200 OK"
+2026-06-12 19:29:38,825 [INFO] httpx: HTTP Request: HEAD https://huggingface.co/Systran/faster-whisper-small/resolve/536b0662742c02347bc0e980a01041f333bce120/config.json "HTTP/1.1 307 Temporary Redirect"
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-06-12 19:29:38,826 [WARNING] huggingface_hub.utils._http: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-06-12 19:29:38,849 [INFO] httpx: HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Systran/faster-whisper-small/536b0662742c02347bc0e980a01041f333bce120/config.json "HTTP/1.1 200 OK"
+2026-06-12 19:29:38,879 [INFO] httpx: HTTP Request: HEAD https://huggingface.co/Systran/faster-whisper-small/resolve/536b0662742c02347bc0e980a01041f333bce120/tokenizer.json "HTTP/1.1 307 Temporary Redirect"
+2026-06-12 19:29:38,881 [INFO] httpx: HTTP Request: GET https://huggingface.co/api/resolve-cache/models/Systran/faster-whisper-small/536b0662742c02347bc0e980a01041f333bce120/config.json "HTTP/1.1 200 OK"
+2026-06-12 19:29:38,885 [INFO] httpx: HTTP Request: HEAD https://huggingface.co/Systran/faster-whisper-small/resolve/536b0662742c02347bc0e980a01041f333bce120/model.bin "HTTP/1.1 302 Found"
+2026-06-12 19:29:38,887 [INFO] httpx: HTTP Request: HEAD https://huggingface.co/Systran/faster-whisper-small/resolve/536b0662742c02347bc0e980a01041f333bce120/vocabulary.txt "HTTP/1.1 307 Temporary Redirect"
+2026-06-12 19:29:38,913 [INFO] httpx: HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Systran/faster-whisper-small/536b0662742c02347bc0e980a01041f333bce120/tokenizer.json "HTTP/1.1 200 OK"
+2026-06-12 19:29:38,920 [INFO] httpx: HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Systran/faster-whisper-small/536b0662742c02347bc0e980a01041f333bce120/vocabulary.txt "HTTP/1.1 200 OK"
+2026-06-12 19:29:38,946 [INFO] httpx: HTTP Request: GET https://huggingface.co/api/resolve-cache/models/Systran/faster-whisper-small/536b0662742c02347bc0e980a01041f333bce120/vocabulary.txt "HTTP/1.1 200 OK"
+2026-06-12 19:29:38,947 [INFO] httpx: HTTP Request: GET https://huggingface.co/api/resolve-cache/models/Systran/faster-whisper-small/536b0662742c02347bc0e980a01041f333bce120/tokenizer.json "HTTP/1.1 200 OK"
+2026-06-12 19:29:48,875 [INFO] faster_whisper: Processing audio with duration 00:22.223
+2026-06-12 19:30:07,626 [INFO] aiogram.event: Update id=77839609 is handled. Duration 30719 ms by bot id=8735469870
+2026-06-12 19:32:08,081 [INFO] aiogram.event: Update id=77839610 is handled. Duration 207 ms by bot id=8735469870
+2026-06-12 19:32:09,587 [INFO] aiogram.event: Update id=77839611 is handled. Duration 85 ms by bot id=8735469870
+2026-06-12 19:35:30,933 [WARNING] aiogram.dispatcher: Received SIGTERM signal
+2026-06-12 19:35:30,934 [INFO] aiogram.dispatcher: Polling stopped for bot @multitoooll_bot id=8735469870 - 'MultiTool'
+2026-06-12 19:35:30,934 [INFO] aiogram.dispatcher: Polling stopped
+2026-06-12 19:35:35,321 [INFO] __main__: Bot starting...
+2026-06-12 19:35:35,324 [INFO] aiogram.dispatcher: Start polling
+2026-06-12 19:35:35,681 [INFO] aiogram.dispatcher: Run polling for bot @multitoooll_bot id=8735469870 - 'MultiTool'
+2026-06-12 19:38:22,316 [INFO] aiogram.event: Update id=77839612 is handled. Duration 179 ms by bot id=8735469870
+2026-06-12 19:38:24,185 [INFO] aiogram.event: Update id=77839613 is handled. Duration 126 ms by bot id=8735469870
+2026-06-12 19:38:34,194 [INFO] aiogram.event: Update id=77839614 is handled. Duration 1662 ms by bot id=8735469870
+2026-06-12 19:38:36,572 [INFO] aiogram.event: Update id=77839615 is not handled. Duration 47 ms by bot id=8735469870
+2026-06-12 19:38:36,572 [ERROR] aiogram.event: Cause exception while process update id=77839615 by bot id=8735469870
+TelegramBadRequest: Telegram server says - Bad Request: there is no text in the message to edit
+Traceback (most recent call last):
+  File "/home/metra/.local/lib/python3.12/site-packages/aiogram/dispatcher/dispatcher.py", line 309, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/metra/.local/lib/python3.12/site-packages/aiogram/dispatcher/dispatcher.py", line 158, in feed_update
+    response = await self.update.wrap_outer_middleware(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/metra/.local/lib/python3.12/site-packages/aiogram/dispatcher/middlewares/error.py", line 25, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/metra/.local/lib/python3.12/site-packages/aiogram/dispatcher/middlewares/user_context.py", line 49, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/metra/.local/lib/python3.12/site-packages/aiogram/fsm/middleware.py", line 42, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/metra/.local/lib/python3.12/site-packages/aiogram/dispatcher/event/telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/metra/.local/lib/python3.12/site-packages/aiogram/dispatcher/event/handler.py", line 43, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "/home/metra/.local/lib/python3.12/site-packages/aiogram/dispatcher/dispatcher.py", line 276, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/metra/.local/lib/python3.12/site-packages/aiogram/dispatcher/router.py", line 142, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/metra/.local/lib/python3.12/site-packages/aiogram/dispatcher/router.py", line 137, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/metra/.local/lib/python3.12/site-packages/aiogram/dispatcher/router.py", line 170, in _propagate_event
+    response = await router.propagate_event(update_type=update_type, event=event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/metra/.local/lib/python3.12/site-packages/aiogram/dispatcher/router.py", line 142, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/metra/.local/lib/python3.12/site-packages/aiogram/dispatcher/router.py", line 137, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/metra/.local/lib/python3.12/site-packages/aiogram/dispatcher/router.py", line 162, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/metra/.local/lib/python3.12/site-packages/aiogram/dispatcher/event/telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/metra/.local/lib/python3.12/site-packages/aiogram/dispatcher/event/handler.py", line 43, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "/home/metra/bot/handlers/menu.py", line 47, in cb_main_menu
+    await callback.message.edit_text(_MENU, reply_markup=get_main_menu())
+  File "/home/metra/.local/lib/python3.12/site-packages/aiogram/methods/base.py", line 84, in emit
+    return await bot(self)
+           ^^^^^^^^^^^^^^^
+  File "/home/metra/.local/lib/python3.12/site-packages/aiogram/client/bot.py", line 480, in __call__
+    return await self.session(self, method, timeout=request_timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/metra/.local/lib/python3.12/site-packages/aiogram/client/session/base.py", line 254, in __call__
+    return cast(TelegramType, await middleware(bot, method))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/metra/.local/lib/python3.12/site-packages/aiogram/client/session/aiohttp.py", line 178, in make_request
+    response = self.check_response(
+               ^^^^^^^^^^^^^^^^^^^^
+  File "/home/metra/.local/lib/python3.12/site-packages/aiogram/client/session/base.py", line 120, in check_response
+    raise TelegramBadRequest(method=method, message=description)
+aiogram.exceptions.TelegramBadRequest: Telegram server says - Bad Request: there is no text in the message to edit
+2026-06-12 19:38:52,478 [INFO] aiogram.event: Update id=77839616 is handled. Duration 142 ms by bot id=8735469870
+2026-06-12 19:38:54,603 [INFO] aiogram.event: Update id=77839617 is not handled. Duration 42 ms by bot id=8735469870
+2026-06-12 19:38:54,603 [ERROR] aiogram.event: Cause exception while process update id=77839617 by bot id=8735469870
+TelegramBadRequest: Telegram server says - Bad Request: there is no text in the message to edit
+Traceback (most recent call last):
+  File "/home/metra/.local/lib/python3.12/site-packages/aiogram/dispatcher/dispatcher.py", line 309, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/metra/.local/lib/python3.12/site-packages/aiogram/dispatcher/dispatcher.py", line 158, in feed_update
+    response = await self.update.wrap_outer_middleware(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/metra/.local/lib/python3.12/site-packages/aiogram/dispatcher/middlewares/error.py", line 25, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/metra/.local/lib/python3.12/site-packages/aiogram/dispatcher/middlewares/user_context.py", line 49, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/metra/.local/lib/python3.12/site-packages/aiogram/fsm/middleware.py", line 42, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/metra/.local/lib/python3.12/site-packages/aiogram/dispatcher/event/telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/metra/.local/lib/python3.12/site-packages/aiogram/dispatcher/event/handler.py", line 43, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "/home/metra/.local/lib/python3.12/site-packages/aiogram/dispatcher/dispatcher.py", line 276, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/metra/.local/lib/python3.12/site-packages/aiogram/dispatcher/router.py", line 142, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/metra/.local/lib/python3.12/site-packages/aiogram/dispatcher/router.py", line 137, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/metra/.local/lib/python3.12/site-packages/aiogram/dispatcher/router.py", line 170, in _propagate_event
+    response = await router.propagate_event(update_type=update_type, event=event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/metra/.local/lib/python3.12/site-packages/aiogram/dispatcher/router.py", line 142, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/metra/.local/lib/python3.12/site-packages/aiogram/dispatcher/router.py", line 137, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/metra/.local/lib/python3.12/site-packages/aiogram/dispatcher/router.py", line 162, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/metra/.local/lib/python3.12/site-packages/aiogram/dispatcher/event/telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/metra/.local/lib/python3.12/site-packages/aiogram/dispatcher/event/handler.py", line 43, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "/home/metra/bot/handlers/menu.py", line 47, in cb_main_menu
+    await callback.message.edit_text(_MENU, reply_markup=get_main_menu())
+  File "/home/metra/.local/lib/python3.12/site-packages/aiogram/methods/base.py", line 84, in emit
+    return await bot(self)
+           ^^^^^^^^^^^^^^^
+  File "/home/metra/.local/lib/python3.12/site-packages/aiogram/client/bot.py", line 480, in __call__
+    return await self.session(self, method, timeout=request_timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/metra/.local/lib/python3.12/site-packages/aiogram/client/session/base.py", line 254, in __call__
+    return cast(TelegramType, await middleware(bot, method))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/metra/.local/lib/python3.12/site-packages/aiogram/client/session/aiohttp.py", line 178, in make_request
+    response = self.check_response(
+               ^^^^^^^^^^^^^^^^^^^^
+  File "/home/metra/.local/lib/python3.12/site-packages/aiogram/client/session/base.py", line 120, in check_response
+    raise TelegramBadRequest(method=method, message=description)
+aiogram.exceptions.TelegramBadRequest: Telegram server says - Bad Request: there is no text in the message to edit
+2026-06-12 19:40:01,074 [WARNING] aiogram.dispatcher: Received SIGTERM signal
+2026-06-12 19:40:01,075 [INFO] aiogram.dispatcher: Polling stopped for bot @multitoooll_bot id=8735469870 - 'MultiTool'
+2026-06-12 19:40:01,075 [INFO] aiogram.dispatcher: Polling stopped
+2026-06-12 19:40:05,666 [INFO] __main__: Bot starting...
+2026-06-12 19:40:05,667 [INFO] aiogram.dispatcher: Start polling
+2026-06-12 19:40:06,824 [INFO] aiogram.dispatcher: Run polling for bot @multitoooll_bot id=8735469870 - 'MultiTool'
+2026-06-12 19:40:45,526 [INFO] aiogram.event: Update id=77839618 is handled. Duration 530 ms by bot id=8735469870
+2026-06-12 19:40:47,416 [INFO] aiogram.event: Update id=77839619 is handled. Duration 114 ms by bot id=8735469870
+2026-06-12 19:40:57,118 [INFO] aiogram.event: Update id=77839620 is handled. Duration 1789 ms by bot id=8735469870
+2026-06-12 19:40:58,662 [INFO] aiogram.event: Update id=77839621 is handled. Duration 155 ms by bot id=8735469870
+2026-06-12 19:50:48,066 [INFO] aiogram.event: Update id=77839622 is handled. Duration 1189 ms by bot id=8735469870
+2026-06-12 19:52:00,382 [INFO] aiogram.event: Update id=77839623 is handled. Duration 168 ms by bot id=8735469870
+2026-06-12 19:53:14,504 [WARNING] aiogram.dispatcher: Received SIGTERM signal
+2026-06-12 19:53:14,505 [INFO] aiogram.dispatcher: Polling stopped for bot @multitoooll_bot id=8735469870 - 'MultiTool'
+2026-06-12 19:53:14,505 [INFO] aiogram.dispatcher: Polling stopped

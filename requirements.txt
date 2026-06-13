@@ -1,0 +1,7 @@
+aiogram==3.7.0
+aiosqlite==0.20.0
+Pillow==10.3.0
+numpy==1.26.4
+yt-dlp==2024.5.27
+openai-whisper==20231117
+python-dotenv==1.0.1
