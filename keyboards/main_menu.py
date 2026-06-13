@@ -13,5 +13,6 @@ def get_main_menu() -> InlineKeyboardMarkup:
             [InlineKeyboardButton(text="📦 Сжатие", callback_data="compress_menu")],
             [InlineKeyboardButton(text="📝 Импорт субтитров", callback_data="transcribe_menu")],
             [InlineKeyboardButton(text="📥 Скачать с соц. сетей", callback_data="download_menu")],
+            [InlineKeyboardButton(text="📄 Скачать PDF с Google Drive", callback_data="gdrive_menu")],
         ]
     )

@@ -6,7 +6,7 @@ from aiogram.fsm.storage.memory import MemoryStorage
 
 from config import BOT_TOKEN
 from database import init_db
-from handlers import audio, compress, download, menu, photo, transcribe, video
+from handlers import audio, compress, download, gdrive, menu, photo, transcribe, video
 from handlers import admin
 from middleware import UserTrackingMiddleware
 
@@ -38,6 +38,7 @@ async def main() -> None:
     dp.include_router(compress.router)
     dp.include_router(transcribe.router)
     dp.include_router(download.router)
+    dp.include_router(gdrive.router)
 
     log.info("Bot starting...")
     await dp.start_polling(bot, allowed_updates=dp.resolve_used_update_types())

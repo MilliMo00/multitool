@@ -5,3 +5,7 @@ numpy==1.26.4
 yt-dlp==2024.5.27
 openai-whisper==20231117
 python-dotenv==1.0.1
+gdown
+selenium
+webdriver-manager
+requests

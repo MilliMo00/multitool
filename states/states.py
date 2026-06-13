@@ -34,6 +34,10 @@ class DownloadStates(StatesGroup):
     waiting_url = State()
 
 
+class GDriveStates(StatesGroup):
+    waiting_url = State()
+
+
 class AdminStates(StatesGroup):
     composing_broadcast  = State()
     confirming_broadcast = State()
